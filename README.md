@@ -90,3 +90,4 @@ Toutes les opérations administratives exigent une session authentifiée côté 
 - Les coordonnées, témoignages et données initiales sont fictifs.
 - Aucun paiement en ligne n’est demandé.
 "# institut-horizon" 
+"# institut-horizon" 
