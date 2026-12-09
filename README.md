@@ -89,3 +89,4 @@ Toutes les opérations administratives exigent une session authentifiée côté 
 - La limitation locale des soumissions est en mémoire par instance. Pour un fort trafic, ajoutez Durable Objects ou Cloudflare Rate Limiting.
 - Les coordonnées, témoignages et données initiales sont fictifs.
 - Aucun paiement en ligne n’est demandé.
+"# institut-horizon" 
