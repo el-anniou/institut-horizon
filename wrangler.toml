@@ -1,0 +1,11 @@
+name = "institut-horizon"
+compatibility_date = "2026-12-09"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "institut-horizon-db"
+database_id = "edb504a2-efd4-4980-80c1-6c52245dd959"
+
+[vars]
+ADMIN_EMAIL = "admin@institut-horizon.mg"

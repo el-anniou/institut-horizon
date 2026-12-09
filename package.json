@@ -1,0 +1,38 @@
+{
+  "name": "institut-horizon",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "pages:dev": "wrangler pages dev dist --d1=DB=institut-horizon-db --port=8788",
+    "db:create": "wrangler d1 create institut-horizon-db",
+    "db:migrate": "wrangler d1 migrations apply institut-horizon-db --remote",
+    "db:migrate:local": "wrangler d1 migrations apply institut-horizon-db --local",
+    "db:seed": "wrangler d1 execute institut-horizon-db --remote --file=migrations/0002_seed.sql",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=institut-horizon"
+  },
+  "dependencies": {
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.172.1"
+  }
+}
